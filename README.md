@@ -9,7 +9,7 @@ Launcher personnalisé dédié à Fortnite OG, avec intégration de backends pri
 
 **Technologies :** C# · .NET · Backend · Networking
 
-### ⚡ [AetherCore](https://github.com/Nactrixx/AetherCore)
+### ⚡ [AetherCore](https://github.com/nactrixxdv/AetherCore)
 Projet de développement d'un serveur indépendant pour AF2 : analyse des communications client-serveur, reverse engineering et reconstruction des systèmes backend.
 
 **Technologies :** Rust · Réseau · Reverse Engineering
